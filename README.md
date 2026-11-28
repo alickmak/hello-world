@@ -34,7 +34,6 @@ Or, you can simply use `git pull` to perform both commands at once:
 $ git pull origin YOUR_BRANCH_NAME
 # Grabs online updates and merges them with your local work
 
-
 $ git fetch origin
 # Fetches updates made to an online repository
 $ git merge origin YOUR_BRANCH_NAME
@@ -61,7 +60,15 @@ puts markdown.to_html
 ```
 
 
+Here is a simple flow chart:
 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
 
 
 
